@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bf821e8f-f2d2-49c5-9919-e583f1d5a547",
+    "orderId": "65615702-b8e8-45f1-8a8e-a87b7bf31ed9",
+    "productId": "cos-002",
+    "quantity": 1,
+    "price": "1,799",
+    "createdAt": "2025-11-27T15:11:28.611Z"
+  },
+  {
+    "id": "2d2d7775-f07e-496d-8ce2-129690c5e1df",
+    "orderId": "763ea665-47a6-43e9-9ec2-9e3ca295fdeb",
+    "productId": "cos-002",
+    "quantity": 1,
+    "price": "1,799",
+    "createdAt": "2025-11-27T15:36:32.120Z"
+  },
+  {
+    "id": "74f28437-36eb-492d-8885-f7b55537597a",
+    "orderId": "25b7e5fd-8675-4971-8f20-69a590ca4ae9",
+    "productId": "cos-002",
+    "quantity": 1,
+    "price": 1,
+    "createdAt": "2025-11-28T16:06:14.966Z"
+  }
+]
